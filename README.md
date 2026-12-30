@@ -32,5 +32,5 @@ Python (pandas), SQL (PostgreSQL), Jupyter Notebook.
 ## Запуск
 
 1. Развернуть базу данных (PostgreSQL, схема и данные — из учебного проекта).
-2. Открыть `notebook.ipynb` в Jupyter Notebook.
+2. Открыть `Project_SQL_UPD.ipynb` в Jupyter Notebook.
 3. Запустить ячейки по порядку: соединение с базой → SQL-запросы → выводы.
